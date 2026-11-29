@@ -1,0 +1,16 @@
+{
+    "eventId": "20261129103057004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "其他",
+    "eventTownName": "北門區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.12691707414218",
+    "eventWgsy": "23.26300119902196",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-11-29T10:32:15+08:00",
+    "atisUpdateTime": "2026-11-29T10:44:25+08:00"
+}
