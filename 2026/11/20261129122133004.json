@@ -1,0 +1,16 @@
+{
+    "eventId": "20261129122133004",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "新市區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.30692909346047",
+    "eventWgsy": "23.090360613604147",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-11-29T12:21:48+08:00",
+    "atisUpdateTime": "2026-11-29T12:29:27+08:00"
+}
