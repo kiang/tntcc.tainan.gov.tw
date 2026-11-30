@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01221",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "709台灣臺南市安南區海西里海中街77巷45弄42號",
+    "eventWgsx": "120.18325779860065",
+    "eventWgsy": "23.03860230363061",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-11-30T10:30:39+08:00",
+    "atisUpdateTime": "2026-11-30T10:44:24+08:00"
+}
