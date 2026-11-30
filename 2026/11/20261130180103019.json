@@ -3,14 +3,14 @@
     "eventType": "DISASTER",
     "eventSubType": "火災",
     "eventContent": "雜草(含廢棄物、墓地)",
-    "eventTownName": "七股區",
+    "eventTownName": "將軍區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.09145563008681",
-    "eventWgsy": "23.172069789743922",
+    "eventWgsx": "120.09740023875312",
+    "eventWgsy": "23.191332671900433",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-11-30T18:03:24+08:00",
-    "atisUpdateTime": "2026-11-30T18:14:31+08:00"
+    "atisUpdateTime": "2026-11-30T18:29:32+08:00"
 }
