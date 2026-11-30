@@ -1,0 +1,16 @@
+{
+    "eventId": "20261201063112003",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "官田區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.34054879348697",
+    "eventWgsy": "23.16414594101755",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T06:31:44+08:00",
+    "atisUpdateTime": "2026-12-01T06:44:24+08:00"
+}

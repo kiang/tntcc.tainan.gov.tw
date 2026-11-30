@@ -1,0 +1,16 @@
+{
+    "eventId": "20261201063550004",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "麻豆區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.22499984183254",
+    "eventWgsy": "23.17789990854422",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T06:36:18+08:00",
+    "atisUpdateTime": "2026-12-01T06:44:24+08:00"
+}
