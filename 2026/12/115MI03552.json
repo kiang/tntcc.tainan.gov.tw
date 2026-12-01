@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03552",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "新營區",
+    "eventSource": "PWB",
+    "eventLocation": "730台灣臺南市新營區民治路",
+    "eventWgsx": "120.30263108609975",
+    "eventWgsy": "23.304524515618386",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T09:02:51+08:00",
+    "atisUpdateTime": "2026-12-01T16:44:52+08:00"
+}

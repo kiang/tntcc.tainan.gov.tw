@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03553",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "701台灣臺南市東區東平路126號",
+    "eventWgsx": "120.23021309249526",
+    "eventWgsy": "22.995333734016302",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T09:15:18+08:00",
+    "atisUpdateTime": "2026-12-01T16:44:52+08:00"
+}
