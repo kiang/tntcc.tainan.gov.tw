@@ -1,0 +1,16 @@
+{
+    "eventId": "234804",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "臺南市虎尾寮污水下水道系統分支管網及用戶接管工程第一標",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.2314970373941",
+    "eventWgsy": "22.995661635076672",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T10:13:50+08:00",
+    "atisUpdateTime": "2026-12-01T10:14:29+08:00"
+}
