@@ -1,0 +1,16 @@
+{
+    "eventId": "GX000166",
+    "eventType": "JAM",
+    "eventSubType": "Jam",
+    "eventContent": "東門路(自由路-東成街) 發生壅塞",
+    "eventTownName": "仁德",
+    "eventSource": "TTIME",
+    "eventLocation": "",
+    "eventWgsx": "120.23675593318968",
+    "eventWgsy": "22.976051245753933",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T08:16:52+08:00",
+    "atisUpdateTime": "2026-12-01T08:29:40+08:00"
+}
