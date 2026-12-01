@@ -1,0 +1,16 @@
+{
+    "eventId": "234791",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "陳泓智給水",
+    "eventTownName": "安平區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.17677215010937",
+    "eventWgsy": "22.998557798415504",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T08:35:26+08:00",
+    "atisUpdateTime": "2026-12-01T08:44:27+08:00"
+}

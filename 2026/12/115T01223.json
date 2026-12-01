@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01223",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "鹽水區",
+    "eventSource": "PWB",
+    "eventLocation": "737台灣臺南市鹽水區北門路7巷30號",
+    "eventWgsx": "120.26963809036744",
+    "eventWgsy": "23.324339501739892",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T08:38:31+08:00",
+    "atisUpdateTime": "2026-12-01T08:44:27+08:00"
+}
