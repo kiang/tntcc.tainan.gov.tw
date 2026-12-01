@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01224",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "中西區",
+    "eventSource": "PWB",
+    "eventLocation": "中西區民權路一段151號",
+    "eventWgsx": "120.20840609511119",
+    "eventWgsy": "22.991040737113774",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T08:50:04+08:00",
+    "atisUpdateTime": "2026-12-01T08:59:27+08:00"
+}
