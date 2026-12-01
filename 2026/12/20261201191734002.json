@@ -1,0 +1,16 @@
+{
+    "eventId": "20261201191734002",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "水上鄉",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.35469569380517",
+    "eventWgsy": "23.41473956929972",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T19:19:25+08:00",
+    "atisUpdateTime": "2026-12-01T19:29:42+08:00"
+}
