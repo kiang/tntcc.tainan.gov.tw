@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03566",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "永康區",
+    "eventSource": "PWB",
+    "eventLocation": "710台灣臺南市永康區西勢里富強路一段207號",
+    "eventWgsx": "120.27427638732465",
+    "eventWgsy": "23.017614118157006",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-01T13:07:42+08:00",
+    "atisUpdateTime": "2026-12-01T15:14:48+08:00"
+}
