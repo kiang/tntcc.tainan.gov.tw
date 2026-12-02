@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03575",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "鹽水區",
+    "eventSource": "PWB",
+    "eventLocation": "737台灣臺南市鹽水區三和里南2鄉道245號",
+    "eventWgsx": "120.22352839578409",
+    "eventWgsy": "23.284350230101225",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T10:07:37+08:00",
+    "atisUpdateTime": "2026-12-02T16:44:51+08:00"
+}
