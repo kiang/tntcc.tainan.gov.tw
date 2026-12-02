@@ -1,0 +1,16 @@
+{
+    "eventId": "20261202100404004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "一般(集合)住宅",
+    "eventTownName": "永康區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.25283419969968",
+    "eventWgsy": "23.032055597250558",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T10:05:04+08:00",
+    "atisUpdateTime": "2026-12-02T10:14:30+08:00"
+}
