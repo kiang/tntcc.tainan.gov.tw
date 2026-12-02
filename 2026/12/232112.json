@@ -1,0 +1,16 @@
+{
+    "eventId": "232112",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "銜接用戶管",
+    "eventTownName": "歸仁區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.30479577187926",
+    "eventWgsy": "22.965080547752635",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T09:05:03+08:00",
+    "atisUpdateTime": "2026-12-02T09:14:29+08:00"
+}

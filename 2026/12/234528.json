@@ -1,0 +1,16 @@
+{
+    "eventId": "234528",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "山上區山上衛生所及山上國中前汰換管線工程(二)",
+    "eventTownName": "山上區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.35556121960748",
+    "eventWgsy": "23.101759387526556",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T09:01:58+08:00",
+    "atisUpdateTime": "2026-12-02T09:14:29+08:00"
+}
