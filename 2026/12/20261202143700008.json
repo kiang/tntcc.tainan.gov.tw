@@ -1,0 +1,16 @@
+{
+    "eventId": "20261202143700008",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "柳營區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.37239988811882",
+    "eventWgsy": "23.25799994191853",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T14:37:34+08:00",
+    "atisUpdateTime": "2026-12-02T14:44:35+08:00"
+}

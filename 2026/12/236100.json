@@ -1,0 +1,16 @@
+{
+    "eventId": "236100",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "府都建設給水",
+    "eventTownName": "南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.18948167124731",
+    "eventWgsy": "22.980073369317434",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T14:34:21+08:00",
+    "atisUpdateTime": "2026-12-02T14:44:43+08:00"
+}
