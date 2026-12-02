@@ -1,0 +1,16 @@
+{
+    "eventId": "233991",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "臺南學甲麻豆漁電共生太陽光電發電廠道路挖掘埋設管線工程",
+    "eventTownName": "麻豆區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.20903230565303",
+    "eventWgsy": "23.20914340012094",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T08:38:14+08:00",
+    "atisUpdateTime": "2026-12-02T08:44:27+08:00"
+}

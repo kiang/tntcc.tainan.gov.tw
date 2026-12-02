@@ -1,0 +1,16 @@
+{
+    "eventId": "236681",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "新設配管(S2D511062-S2D511063)",
+    "eventTownName": "新營區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.28737064173798",
+    "eventWgsy": "23.308067342579115",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T08:38:42+08:00",
+    "atisUpdateTime": "2026-12-02T08:44:27+08:00"
+}
