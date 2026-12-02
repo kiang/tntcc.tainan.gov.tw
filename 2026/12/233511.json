@@ -1,0 +1,16 @@
+{
+    "eventId": "233511",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "鋆山建設給水",
+    "eventTownName": "安平區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.1749918394762",
+    "eventWgsy": "22.99369099519847",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T10:58:22+08:00",
+    "atisUpdateTime": "2026-12-02T11:14:34+08:00"
+}
