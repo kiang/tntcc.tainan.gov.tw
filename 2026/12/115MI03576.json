@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03576",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "歸仁區",
+    "eventSource": "PWB",
+    "eventLocation": "711台灣臺南市歸仁區長榮路一段3號",
+    "eventWgsx": "120.26598008746913",
+    "eventWgsy": "22.91015679401214",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-02T11:06:00+08:00",
+    "atisUpdateTime": "2026-12-02T16:14:49+08:00"
+}
