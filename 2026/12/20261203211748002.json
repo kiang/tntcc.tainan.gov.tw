@@ -1,0 +1,16 @@
+{
+    "eventId": "20261203211748002",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "柳營區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.38368025381062",
+    "eventWgsy": "23.282619040115314",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-03T21:19:55+08:00",
+    "atisUpdateTime": "2026-12-03T21:29:42+08:00"
+}
