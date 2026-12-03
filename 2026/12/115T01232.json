@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01232",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "北區",
+    "eventSource": "PWB",
+    "eventLocation": "704台灣臺南市北區長興里公園南路152巷22-1號",
+    "eventWgsx": "120.20647649544183",
+    "eventWgsy": "23.00206562934013",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-03T14:40:42+08:00",
+    "atisUpdateTime": "2026-12-03T14:44:44+08:00"
+}
