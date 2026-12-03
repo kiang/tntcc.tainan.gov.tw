@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01230",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "緊急配合工程",
+    "eventTownName": "安平區",
+    "eventSource": "PWB",
+    "eventLocation": "臺南慈濟高中 708台灣臺南市安平區文平路180號",
+    "eventWgsx": "120.17779409879603",
+    "eventWgsy": "22.985891740842675",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-03T09:21:26+08:00",
+    "atisUpdateTime": "2026-12-03T09:29:30+08:00"
+}
