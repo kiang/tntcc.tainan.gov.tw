@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01228",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "709台灣臺南市安南區淵西里安中路四段320巷129弄2號",
+    "eventWgsx": "120.16783310062152",
+    "eventWgsy": "23.052883193601538",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-03T08:48:39+08:00",
+    "atisUpdateTime": "2026-12-03T08:59:29+08:00"
+}
