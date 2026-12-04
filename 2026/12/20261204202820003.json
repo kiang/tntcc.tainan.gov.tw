@@ -1,0 +1,16 @@
+{
+    "eventId": "20261204202820003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "汽機車",
+    "eventTownName": "中西區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.19885331699331",
+    "eventWgsy": "23.000239824112665",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-04T20:29:07+08:00",
+    "atisUpdateTime": "2026-12-04T20:29:43+08:00"
+}
