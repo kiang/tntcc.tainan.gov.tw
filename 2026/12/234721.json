@@ -1,0 +1,16 @@
+{
+    "eventId": "234721",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "孔蓋提升新工法(S2D510272-S2L558244)",
+    "eventTownName": "新營區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.30991244239728",
+    "eventWgsy": "23.30151334261679",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-04T16:12:01+08:00",
+    "atisUpdateTime": "2026-12-04T16:14:45+08:00"
+}
