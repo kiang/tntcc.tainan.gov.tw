@@ -1,0 +1,16 @@
+{
+    "eventId": "234755",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "七股區173縣道新設400mm管線工程(WQ-115-061-0008、WR-115-0601-0031)",
+    "eventTownName": "七股區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.14241769318664",
+    "eventWgsy": "23.095854063177015",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-04T09:04:02+08:00",
+    "atisUpdateTime": "2026-12-04T09:14:27+08:00"
+}
