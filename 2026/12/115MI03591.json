@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03591",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "新市區",
+    "eventSource": "PWB",
+    "eventLocation": "744台灣臺南市新市區民生路",
+    "eventWgsx": "120.28111908701844",
+    "eventWgsy": "23.08394067133243",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-04T08:49:06+08:00",
+    "atisUpdateTime": "2026-12-04T15:29:42+08:00"
+}

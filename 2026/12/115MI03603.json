@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03603",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "安定區",
+    "eventSource": "PWB",
+    "eventLocation": "745009台灣臺南市安定區",
+    "eventWgsx": "120.23580309266714",
+    "eventWgsy": "23.096764662424548",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-04T13:44:39+08:00",
+    "atisUpdateTime": "2026-12-04T15:29:42+08:00"
+}
