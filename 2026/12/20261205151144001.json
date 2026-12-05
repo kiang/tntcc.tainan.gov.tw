@@ -1,0 +1,16 @@
+{
+    "eventId": "20261205151144001",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "歸仁區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.31776129507082",
+    "eventWgsy": "22.935859155475942",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-05T15:13:08+08:00",
+    "atisUpdateTime": "2026-12-05T15:14:34+08:00"
+}
