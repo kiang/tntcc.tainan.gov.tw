@@ -2,15 +2,15 @@
     "eventId": "20261205162818008",
     "eventType": "DISASTER",
     "eventSubType": "火災",
-    "eventContent": "汽機車",
+    "eventContent": "雜草(含廢棄物、墓地)",
     "eventTownName": "七股區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.12654373439327",
-    "eventWgsy": "23.15935183450218",
+    "eventWgsx": "120.12664833710743",
+    "eventWgsy": "23.15924002546796",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-05T16:28:54+08:00",
-    "atisUpdateTime": "2026-12-05T16:44:37+08:00"
+    "atisUpdateTime": "2026-12-05T16:59:38+08:00"
 }
