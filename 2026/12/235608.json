@@ -1,0 +1,16 @@
+{
+    "eventId": "235608",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "人手孔提升",
+    "eventTownName": "中西區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.20538876578915",
+    "eventWgsy": "22.98898396900731",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-05T08:29:36+08:00",
+    "atisUpdateTime": "2026-12-05T08:44:28+08:00"
+}
