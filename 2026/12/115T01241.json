@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01241",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "關廟區",
+    "eventSource": "PWB",
+    "eventLocation": "718台灣臺南市關廟區中正路717號",
+    "eventWgsx": "120.33595307945214",
+    "eventWgsy": "22.963253756330484",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-05T13:48:39+08:00",
+    "atisUpdateTime": "2026-12-05T13:59:43+08:00"
+}
