@@ -1,0 +1,16 @@
+{
+    "eventId": "20261206091611004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "永康區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.27603673424294",
+    "eventWgsy": "23.03326334584512",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-06T09:17:46+08:00",
+    "atisUpdateTime": "2026-12-06T09:44:28+08:00"
+}
