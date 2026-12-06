@@ -1,0 +1,16 @@
+{
+    "eventId": "20261207074050001",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "善化區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.28349983068625",
+    "eventWgsy": "23.12189994513915",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-07T07:41:57+08:00",
+    "atisUpdateTime": "2026-12-07T07:44:27+08:00"
+}
