@@ -1,0 +1,16 @@
+{
+    "eventId": "20261207061445003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "汽機車",
+    "eventTownName": "新營區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.29509982095692",
+    "eventWgsy": "23.30559992849052",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-07T06:15:55+08:00",
+    "atisUpdateTime": "2026-12-07T06:29:26+08:00"
+}
