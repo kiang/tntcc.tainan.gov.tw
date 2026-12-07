@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03631",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "新化區",
+    "eventSource": "PWB",
+    "eventLocation": "712台灣臺南市新化區太平街150巷47號",
+    "eventWgsx": "120.30054708430418",
+    "eventWgsy": "23.039343702742652",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-07T11:48:35+08:00",
+    "atisUpdateTime": "2026-12-07T15:59:48+08:00"
+}
