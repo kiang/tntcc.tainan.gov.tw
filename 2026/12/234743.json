@@ -1,0 +1,16 @@
+{
+    "eventId": "234743",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "(建物引進)新營區東學路16號等5戶(S2L558254-S2L558256)",
+    "eventTownName": "新營區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.3233905698092",
+    "eventWgsy": "23.3152985747961",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-07T13:25:31+08:00",
+    "atisUpdateTime": "2026-12-07T13:44:41+08:00"
+}
