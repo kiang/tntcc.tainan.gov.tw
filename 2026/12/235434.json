@@ -1,0 +1,16 @@
+{
+    "eventId": "235434",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "埋設電信引上管(客訴遷移)",
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.19453777200852",
+    "eventWgsy": "23.0336523637959",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-07T15:59:57+08:00",
+    "atisUpdateTime": "2026-12-07T16:14:49+08:00"
+}
