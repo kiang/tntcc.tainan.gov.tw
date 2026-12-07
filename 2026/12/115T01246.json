@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01246",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "永康區",
+    "eventSource": "PWB",
+    "eventLocation": "710台灣臺南市永康區復國二路143號",
+    "eventWgsx": "120.24792309046933",
+    "eventWgsy": "23.01055872321743",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-07T08:56:52+08:00",
+    "atisUpdateTime": "2026-12-07T09:14:29+08:00"
+}
