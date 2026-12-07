@@ -6,11 +6,11 @@
     "eventTownName": "東區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.21987037130938",
-    "eventWgsy": "22.966309631150192",
+    "eventWgsx": "120.21985423601326",
+    "eventWgsy": "22.96633780984698",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-07T08:07:41+08:00",
-    "atisUpdateTime": "2026-12-07T08:14:28+08:00"
+    "atisUpdateTime": "2026-12-07T08:29:28+08:00"
 }

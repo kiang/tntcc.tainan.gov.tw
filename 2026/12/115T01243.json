@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01243",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "新營區",
+    "eventSource": "PWB",
+    "eventLocation": "730台灣臺南市新營區建業路193巷10弄1號",
+    "eventWgsx": "120.29783608664489",
+    "eventWgsy": "23.297987520245687",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-07T08:15:30+08:00",
+    "atisUpdateTime": "2026-12-07T08:29:28+08:00"
+}
