@@ -1,0 +1,16 @@
+{
+    "eventId": "234652",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "埋設電信配管",
+    "eventTownName": "中西區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.19846485749142",
+    "eventWgsy": "23.000576966911588",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-08T10:48:27+08:00",
+    "atisUpdateTime": "2026-12-08T10:59:37+08:00"
+}
