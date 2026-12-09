@@ -1,0 +1,16 @@
+{
+    "eventId": "20261209101900004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "新化區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.35539988100832",
+    "eventWgsy": "23.0513999734751",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T10:20:19+08:00",
+    "atisUpdateTime": "2026-12-09T10:29:26+08:00"
+}
