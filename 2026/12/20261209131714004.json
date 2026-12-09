@@ -1,0 +1,16 @@
+{
+    "eventId": "20261209131714004",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "鹿草鄉",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.35472669984703",
+    "eventWgsy": "23.405714490724375",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T13:18:39+08:00",
+    "atisUpdateTime": "2026-12-09T13:29:28+08:00"
+}
