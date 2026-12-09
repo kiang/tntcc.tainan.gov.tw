@@ -1,0 +1,16 @@
+{
+    "eventId": "20261209185244004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "工廠及倉庫(含石化工業設備設施)",
+    "eventTownName": "官田區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.32246288547043",
+    "eventWgsy": "23.207774441483252",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T18:55:57+08:00",
+    "atisUpdateTime": "2026-12-09T18:59:35+08:00"
+}
