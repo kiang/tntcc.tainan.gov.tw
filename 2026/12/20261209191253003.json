@@ -1,0 +1,16 @@
+{
+    "eventId": "20261209191253003",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "鹽水區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.27163187365389",
+    "eventWgsy": "23.324895326738503",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T19:13:22+08:00",
+    "atisUpdateTime": "2026-12-09T19:14:36+08:00"
+}
