@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03649",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "仁德區",
+    "eventSource": "PWB",
+    "eventLocation": "717台灣臺南市仁德區太子南路22巷11號",
+    "eventWgsx": "120.25839708902622",
+    "eventWgsy": "22.989617737962043",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T08:59:07+08:00",
+    "atisUpdateTime": "2026-12-09T17:14:48+08:00"
+}

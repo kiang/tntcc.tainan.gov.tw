@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03656",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "北區",
+    "eventSource": "PWB",
+    "eventLocation": "704台灣臺南市北區文元寮",
+    "eventWgsx": "120.19367179711976",
+    "eventWgsy": "23.015293720045726",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T12:41:44+08:00",
+    "atisUpdateTime": "2026-12-09T17:14:48+08:00"
+}

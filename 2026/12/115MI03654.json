@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03654",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "北區",
+    "eventSource": "PWB",
+    "eventLocation": "704台灣臺南市北區元美里和緯路三段292號",
+    "eventWgsx": "120.1967867966963",
+    "eventWgsy": "23.01039542349246",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T11:28:25+08:00",
+    "atisUpdateTime": "2026-12-09T17:14:48+08:00"
+}
