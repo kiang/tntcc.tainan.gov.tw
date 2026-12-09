@@ -1,0 +1,16 @@
+{
+    "eventId": "236785",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "埋設電信引上管",
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.21534368217576",
+    "eventWgsy": "23.04128425020891",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-09T15:29:29+08:00",
+    "atisUpdateTime": "2026-12-09T15:44:44+08:00"
+}
