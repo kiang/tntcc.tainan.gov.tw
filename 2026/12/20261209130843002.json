@@ -6,11 +6,11 @@
     "eventTownName": "西港區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.2101058904639",
-    "eventWgsy": "23.12711973019278",
+    "eventWgsx": "120.20999984815765",
+    "eventWgsy": "23.12699992753127",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-09T13:08:57+08:00",
-    "atisUpdateTime": "2026-12-09T13:29:28+08:00"
+    "atisUpdateTime": "2026-12-09T13:44:29+08:00"
 }
