@@ -1,0 +1,16 @@
+{
+    "eventId": "235102",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "C250386佳里區公所線路遷移工程",
+    "eventTownName": "佳里區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.17490555656904",
+    "eventWgsy": "23.163395411092694",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-10T08:32:04+08:00",
+    "atisUpdateTime": "2026-12-10T08:44:27+08:00"
+}
