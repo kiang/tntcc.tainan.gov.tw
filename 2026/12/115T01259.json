@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01259",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "709台灣臺南市安南區安富里府安路五段170-5號",
+    "eventWgsx": "120.19696339677947",
+    "eventWgsy": "23.022308915085176",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-10T10:39:13+08:00",
+    "atisUpdateTime": "2026-12-10T10:44:32+08:00"
+}
