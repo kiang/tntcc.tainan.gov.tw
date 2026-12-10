@@ -1,0 +1,16 @@
+{
+    "eventId": "237436",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "配合汙水井(C11)手孔提升",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.2209385983673",
+    "eventWgsy": "22.974821543616518",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-10T13:59:59+08:00",
+    "atisUpdateTime": "2026-12-10T14:14:41+08:00"
+}
