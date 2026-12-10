@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01257",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "瓦斯漏氣",
+    "eventTownName": "新市區",
+    "eventSource": "PWB",
+    "eventLocation": "744台灣臺南市新市區中正路",
+    "eventWgsx": "120.29410208561409",
+    "eventWgsy": "23.107087654959",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-10T08:51:19+08:00",
+    "atisUpdateTime": "2026-12-10T08:59:27+08:00"
+}

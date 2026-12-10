@@ -1,0 +1,16 @@
+{
+    "eventId": "234914",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "安定區南133及中榮里許中營汰換管線工程",
+    "eventTownName": "安定區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.24113323079665",
+    "eventWgsy": "23.096050841790575",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-10T08:47:35+08:00",
+    "atisUpdateTime": "2026-12-10T08:59:27+08:00"
+}
