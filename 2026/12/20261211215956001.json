@@ -1,0 +1,16 @@
+{
+    "eventId": "20261211215956001",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "善化區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.33045018648782",
+    "eventWgsy": "23.147007982408415",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-11T22:01:14+08:00",
+    "atisUpdateTime": "2026-12-11T22:14:22+08:00"
+}
