@@ -1,0 +1,16 @@
+{
+    "eventId": "232174",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "緊急工程",
+    "eventTownName": "安平區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.18378190014305",
+    "eventWgsy": "22.985493426254088",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-11T14:38:18+08:00",
+    "atisUpdateTime": "2026-12-11T14:44:14+08:00"
+}
