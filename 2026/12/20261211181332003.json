@@ -1,0 +1,16 @@
+{
+    "eventId": "20261211181332003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "一般(集合)住宅",
+    "eventTownName": "善化區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.28837482916934",
+    "eventWgsy": "23.13316449535953",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-11T18:14:32+08:00",
+    "atisUpdateTime": "2026-12-11T18:29:17+08:00"
+}
