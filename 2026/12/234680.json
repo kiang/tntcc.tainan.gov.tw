@@ -1,0 +1,16 @@
+{
+    "eventId": "234680",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "B250784設計課南擴604台17線架空線路地下化工程",
+    "eventTownName": "南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.18342896128927",
+    "eventWgsy": "22.957099892462903",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-11T08:42:30+08:00",
+    "atisUpdateTime": "2026-12-11T08:59:34+08:00"
+}
