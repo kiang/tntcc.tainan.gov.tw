@@ -1,0 +1,16 @@
+{
+    "eventId": "219823",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "管線遷移工程",
+    "eventTownName": "安平區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.17421018198506",
+    "eventWgsy": "22.984915048916193",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-11T13:34:38+08:00",
+    "atisUpdateTime": "2026-12-11T14:14:13+08:00"
+}
