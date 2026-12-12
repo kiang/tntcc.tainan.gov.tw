@@ -1,0 +1,16 @@
+{
+    "eventId": "20261212115427017",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "東區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.21610861775919",
+    "eventWgsy": "22.972763103315927",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-12T11:54:57+08:00",
+    "atisUpdateTime": "2026-12-12T11:59:29+08:00"
+}
