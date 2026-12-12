@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01265",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "中西區",
+    "eventSource": "PWB",
+    "eventLocation": "中西區西賢一街33號",
+    "eventWgsx": "120.17770609893219",
+    "eventWgsy": "22.999852730991307",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-12T09:06:00+08:00",
+    "atisUpdateTime": "2026-12-12T09:14:28+08:00"
+}
