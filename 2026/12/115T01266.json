@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01266",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": null,
+    "eventSource": "PWB",
+    "eventLocation": "709台灣臺南市安南區理想里海佃路二段150巷64號",
+    "eventWgsx": "120.19096189761363",
+    "eventWgsy": "23.033675907082838",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-12T09:44:06+08:00",
+    "atisUpdateTime": "2026-12-12T09:59:30+08:00"
+}
