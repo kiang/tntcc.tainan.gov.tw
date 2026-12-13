@@ -1,0 +1,16 @@
+{
+    "eventId": "20261213100334004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "臨時屋(含工寮、樣品屋、雞舍等無門牌之建築物)",
+    "eventTownName": "中西區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.19106965026769",
+    "eventWgsy": "23.001720678277653",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-13T10:04:34+08:00",
+    "atisUpdateTime": "2026-12-13T10:14:26+08:00"
+}
