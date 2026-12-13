@@ -1,0 +1,16 @@
+{
+    "eventId": "20261214010558004",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "七股區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.13476303112552",
+    "eventWgsy": "23.14358695273061",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-14T01:06:21+08:00",
+    "atisUpdateTime": "2026-12-14T01:14:44+08:00"
+}
