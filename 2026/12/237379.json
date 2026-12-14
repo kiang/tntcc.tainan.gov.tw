@@ -1,0 +1,16 @@
+{
+    "eventId": "237379",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "新化區知義里山腳里等汰換管線工程(RC-115-0601-0041、RZ-115-0601-0041)",
+    "eventTownName": "新化區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.3138097826126",
+    "eventWgsy": "23.023033461828568",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-14T13:55:46+08:00",
+    "atisUpdateTime": "2026-12-14T14:14:43+08:00"
+}
