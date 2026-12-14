@@ -1,0 +1,16 @@
+{
+    "eventId": "234088",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "路面漏水搶修工程",
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.17963683217405",
+    "eventWgsy": "23.06905777498328",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-14T14:17:51+08:00",
+    "atisUpdateTime": "2026-12-14T14:29:44+08:00"
+}
