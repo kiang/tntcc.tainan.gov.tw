@@ -1,0 +1,16 @@
+{
+    "eventId": "20261214171458008",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "關廟區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.32614350772188",
+    "eventWgsy": "22.960794638586947",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-14T17:15:18+08:00",
+    "atisUpdateTime": "2026-12-14T17:29:43+08:00"
+}
