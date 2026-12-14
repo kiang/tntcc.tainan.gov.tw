@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01270",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "瓦斯漏氣",
+    "eventTownName": "永康區",
+    "eventSource": "PWB",
+    "eventLocation": "710台灣臺南市永康區塩洲二街182號",
+    "eventWgsx": "120.2361170921857",
+    "eventWgsy": "23.044035699631216",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-14T08:37:44+08:00",
+    "atisUpdateTime": "2026-12-14T08:44:28+08:00"
+}
