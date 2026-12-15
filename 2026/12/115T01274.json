@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01274",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "歸仁區",
+    "eventSource": "PWB",
+    "eventLocation": "711台灣臺南市歸仁區七甲五街11號",
+    "eventWgsx": "120.29283608480546",
+    "eventWgsy": "22.983241742355347",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-15T10:35:51+08:00",
+    "atisUpdateTime": "2026-12-15T10:44:30+08:00"
+}
