@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01272",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": null,
+    "eventSource": "PWB",
+    "eventLocation": "704台灣臺南市北區仁愛里長榮路四段33號",
+    "eventWgsx": "120.22232969352382",
+    "eventWgsy": "23.00354792824451",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-15T09:46:06+08:00",
+    "atisUpdateTime": "2026-12-15T09:59:28+08:00"
+}
