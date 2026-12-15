@@ -2,15 +2,15 @@
     "eventId": "20261215150709004",
     "eventType": "DISASTER",
     "eventSubType": "火災",
-    "eventContent": "其他",
+    "eventContent": "雜草(含廢棄物、墓地)",
     "eventTownName": "學甲區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.20119981282076",
-    "eventWgsy": "23.287499923451602",
+    "eventWgsx": "120.20175476556908",
+    "eventWgsy": "23.28701472862699",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-15T15:08:20+08:00",
-    "atisUpdateTime": "2026-12-15T15:14:38+08:00"
+    "atisUpdateTime": "2026-12-15T15:29:38+08:00"
 }
