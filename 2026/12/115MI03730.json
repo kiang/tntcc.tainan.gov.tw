@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03730",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "北區",
+    "eventSource": "PWB",
+    "eventLocation": "704台灣臺南市北區賢北街57巷42號",
+    "eventWgsx": "120.18196309848703",
+    "eventWgsy": "23.008200725087335",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-16T10:07:32+08:00",
+    "atisUpdateTime": "2026-12-16T16:44:57+08:00"
+}
