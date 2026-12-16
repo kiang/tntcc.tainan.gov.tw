@@ -1,0 +1,16 @@
+{
+    "eventId": "234031",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "臺南學甲麻豆漁電共生太陽光電發電廠電纜佈線工程",
+    "eventTownName": "學甲區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.20660725526788",
+    "eventWgsy": "23.243068478967576",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-16T09:06:25+08:00",
+    "atisUpdateTime": "2026-12-16T09:14:30+08:00"
+}
