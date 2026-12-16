@@ -1,0 +1,16 @@
+{
+    "eventId": "235312",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "孔蓋下地刨鋪(S2D521747)",
+    "eventTownName": "官田區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.29710475676215",
+    "eventWgsy": "23.187564169384306",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-16T10:30:05+08:00",
+    "atisUpdateTime": "2026-12-16T10:44:36+08:00"
+}
