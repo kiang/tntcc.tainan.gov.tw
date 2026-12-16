@@ -1,0 +1,16 @@
+{
+    "eventId": "20261216180632004",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "新化區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.29448342842139",
+    "eventWgsy": "23.03536023967395",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-16T18:06:49+08:00",
+    "atisUpdateTime": "2026-12-16T18:14:42+08:00"
+}
