@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01277",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "仁德區",
+    "eventSource": "PWB",
+    "eventLocation": "717台灣臺南市仁德區土庫路350號",
+    "eventWgsx": "120.25872608893282",
+    "eventWgsy": "22.9830267426121",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-17T09:45:16+08:00",
+    "atisUpdateTime": "2026-12-17T09:59:35+08:00"
+}
