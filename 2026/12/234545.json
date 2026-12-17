@@ -1,0 +1,16 @@
+{
+    "eventId": "234545",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "孔蓋提升及修配管(S2D510270-S2L555219)",
+    "eventTownName": "官田區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.33035519033912",
+    "eventWgsy": "23.212290261842302",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-17T11:36:33+08:00",
+    "atisUpdateTime": "2026-12-17T11:44:41+08:00"
+}
