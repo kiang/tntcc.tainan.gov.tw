@@ -1,0 +1,16 @@
+{
+    "eventId": "20261217124119008",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "佳里區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.18165685765499",
+    "eventWgsy": "23.14937381705264",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-17T12:41:35+08:00",
+    "atisUpdateTime": "2026-12-17T12:44:34+08:00"
+}
