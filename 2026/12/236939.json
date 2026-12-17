@@ -1,0 +1,16 @@
+{
+    "eventId": "236939",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "電纜斷線搶修",
+    "eventTownName": "永康區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.25640601532925",
+    "eventWgsy": "23.027193944557354",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-17T11:12:02+08:00",
+    "atisUpdateTime": "2026-12-17T11:29:41+08:00"
+}
