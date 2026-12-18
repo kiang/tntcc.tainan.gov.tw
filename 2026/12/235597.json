@@ -1,0 +1,16 @@
+{
+    "eventId": "235597",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "銜接用戶管",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.23695677988596",
+    "eventWgsy": "22.99162441736893",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-18T10:59:53+08:00",
+    "atisUpdateTime": "2026-12-18T11:14:34+08:00"
+}
