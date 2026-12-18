@@ -1,0 +1,16 @@
+{
+    "eventId": "20261218144903008",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "汽機車",
+    "eventTownName": "永康區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.25021936198125",
+    "eventWgsy": "23.02072426451756",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-18T14:50:37+08:00",
+    "atisUpdateTime": "2026-12-18T14:59:41+08:00"
+}
