@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01279",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "中西區",
+    "eventSource": "PWB",
+    "eventLocation": "中西區金華路三段99號",
+    "eventWgsx": "120.19241909705475",
+    "eventWgsy": "22.990615737463667",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-18T08:43:50+08:00",
+    "atisUpdateTime": "2026-12-18T08:59:33+08:00"
+}
