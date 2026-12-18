@@ -1,0 +1,16 @@
+{
+    "eventId": "234565",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "7260343設計課線路改接工程",
+    "eventTownName": "南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.19054516957975",
+    "eventWgsy": "22.96147315590826",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-18T09:45:16+08:00",
+    "atisUpdateTime": "2026-12-18T09:59:37+08:00"
+}
