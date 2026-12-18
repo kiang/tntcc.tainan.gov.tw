@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01280",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "北區",
+    "eventSource": "PWB",
+    "eventLocation": "北區文賢路833巷37號",
+    "eventWgsx": "120.19206209732805",
+    "eventWgsy": "23.01660971912207",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-18T11:50:09+08:00",
+    "atisUpdateTime": "2026-12-18T11:59:37+08:00"
+}
