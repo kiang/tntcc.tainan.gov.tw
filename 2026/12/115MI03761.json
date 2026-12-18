@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03761",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "南區",
+    "eventSource": "PWB",
+    "eventLocation": "702台灣臺南市南區廣州里福吉五街15號",
+    "eventWgsx": "120.1904592967477",
+    "eventWgsy": "22.92881988107665",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-18T06:49:25+08:00",
+    "atisUpdateTime": "2026-12-18T16:14:55+08:00"
+}
