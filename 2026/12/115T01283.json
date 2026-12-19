@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01283",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "台南市立醫院 701台灣臺南市東區崇明路與崇明22街口",
+    "eventWgsx": "120.22573409280628",
+    "eventWgsy": "22.96776075348744",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-19T09:49:35+08:00",
+    "atisUpdateTime": "2026-12-19T09:59:37+08:00"
+}
