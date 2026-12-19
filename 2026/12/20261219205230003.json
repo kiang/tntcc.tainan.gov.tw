@@ -3,14 +3,14 @@
     "eventType": "ACCIDENT",
     "eventSubType": "緊急救護",
     "eventContent": "車禍",
-    "eventTownName": "西港區",
+    "eventTownName": "七股區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.17558776977053",
-    "eventWgsy": "23.107324756701647",
+    "eventWgsx": "120.17178387885454",
+    "eventWgsy": "23.107924866159397",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-19T20:55:59+08:00",
-    "atisUpdateTime": "2026-12-19T20:59:54+08:00"
+    "atisUpdateTime": "2026-12-19T21:14:55+08:00"
 }
