@@ -1,0 +1,16 @@
+{
+    "eventId": "20261220085239001",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "一般(集合)住宅",
+    "eventTownName": "白河區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.41240125208819",
+    "eventWgsy": "23.34830795571015",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-20T08:53:50+08:00",
+    "atisUpdateTime": "2026-12-20T08:59:34+08:00"
+}
