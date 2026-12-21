@@ -1,0 +1,16 @@
+{
+    "eventId": "236812",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "截斷氣源",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.2274447561196",
+    "eventWgsy": "22.961052258827422",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-21T09:00:08+08:00",
+    "atisUpdateTime": "2026-12-21T09:14:29+08:00"
+}
