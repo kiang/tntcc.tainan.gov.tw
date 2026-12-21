@@ -1,0 +1,16 @@
+{
+    "eventId": "234608",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "川御建設銜管",
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.18061185549871",
+    "eventWgsy": "23.013850717353325",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-21T09:33:46+08:00",
+    "atisUpdateTime": "2026-12-21T09:44:31+08:00"
+}
