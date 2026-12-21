@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03791",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "709台灣臺南市安南區幸福里府安路六段4號",
+    "eventWgsx": "120.19203879736123",
+    "eventWgsy": "23.020042216700006",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-21T09:05:34+08:00",
+    "atisUpdateTime": "2026-12-21T10:44:35+08:00"
+}
