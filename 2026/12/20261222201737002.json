@@ -1,0 +1,16 @@
+{
+    "eventId": "20261222201737002",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "仁德區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.20167457917175",
+    "eventWgsy": "22.930242785926133",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-22T20:19:58+08:00",
+    "atisUpdateTime": "2026-12-22T20:29:31+08:00"
+}
