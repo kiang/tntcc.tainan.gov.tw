@@ -1,0 +1,16 @@
+{
+    "eventId": "20261222181717004",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "白河區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.42979527103277",
+    "eventWgsy": "23.388520002346702",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-22T18:17:56+08:00",
+    "atisUpdateTime": "2026-12-22T18:29:28+08:00"
+}
