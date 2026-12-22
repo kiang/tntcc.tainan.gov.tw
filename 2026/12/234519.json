@@ -1,0 +1,16 @@
+{
+    "eventId": "234519",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "銜接配管(S2L556177) ",
+    "eventTownName": "下營區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.29450081101679",
+    "eventWgsy": "23.254647582424642",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-22T13:42:50+08:00",
+    "atisUpdateTime": "2026-12-22T13:59:50+08:00"
+}
