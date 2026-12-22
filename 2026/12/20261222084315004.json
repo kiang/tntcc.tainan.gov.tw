@@ -1,0 +1,16 @@
+{
+    "eventId": "20261222084315004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "汽機車",
+    "eventTownName": "六甲區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.35048936520108",
+    "eventWgsy": "23.224579210293818",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-22T08:44:03+08:00",
+    "atisUpdateTime": "2026-12-22T08:44:28+08:00"
+}
