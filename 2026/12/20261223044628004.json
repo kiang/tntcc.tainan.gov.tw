@@ -6,11 +6,11 @@
     "eventTownName": "新營區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.28202557455892",
-    "eventWgsy": "23.30988957998243",
+    "eventWgsx": "120.28075859425103",
+    "eventWgsy": "23.30979807846632",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-23T04:47:35+08:00",
-    "atisUpdateTime": "2026-12-23T07:14:27+08:00"
+    "atisUpdateTime": "2026-12-23T07:29:28+08:00"
 }
