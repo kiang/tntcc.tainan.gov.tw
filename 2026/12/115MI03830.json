@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03830",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "關廟區",
+    "eventSource": "PWB",
+    "eventLocation": "718台灣臺南市關廟區中正路723號",
+    "eventWgsx": "120.33582407946959",
+    "eventWgsy": "22.96351775614461",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-23T14:05:12+08:00",
+    "atisUpdateTime": "2026-12-23T17:14:57+08:00"
+}

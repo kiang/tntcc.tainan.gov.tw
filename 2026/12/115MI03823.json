@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03823",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "新化區",
+    "eventSource": "PWB",
+    "eventLocation": "712台灣臺南市新化區唪口里唪口142號之38號",
+    "eventWgsx": "120.29102178546611",
+    "eventWgsy": "23.03992370236248",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-23T09:18:16+08:00",
+    "atisUpdateTime": "2026-12-23T17:14:57+08:00"
+}
