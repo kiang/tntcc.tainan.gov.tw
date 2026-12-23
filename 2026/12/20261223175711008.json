@@ -6,11 +6,11 @@
     "eventTownName": "新市區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.31674445448851",
-    "eventWgsy": "23.096259732959634",
+    "eventWgsx": "120.31756529752958",
+    "eventWgsy": "23.100278218702012",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-23T17:57:31+08:00",
-    "atisUpdateTime": "2026-12-23T18:14:26+08:00"
+    "atisUpdateTime": "2026-12-23T18:29:26+08:00"
 }
