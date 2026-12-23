@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01298",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "佳里區",
+    "eventSource": "PWB",
+    "eventLocation": "722台灣臺南市佳里區延平路195號",
+    "eventWgsx": "120.17862410025265",
+    "eventWgsy": "23.158721618885973",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-23T09:29:38+08:00",
+    "atisUpdateTime": "2026-12-23T09:44:35+08:00"
+}

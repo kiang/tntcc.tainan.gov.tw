@@ -1,0 +1,16 @@
+{
+    "eventId": "237504",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "臺南孝智161kV及22.8kV共同路徑電纜管路挖埋土木工程171線13K+200~ 13K+400",
+    "eventTownName": "麻豆區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.2109487132178",
+    "eventWgsy": "23.199239790364096",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-23T09:21:00+08:00",
+    "atisUpdateTime": "2026-12-23T09:44:35+08:00"
+}
