@@ -1,0 +1,16 @@
+{
+    "eventId": "GN00004",
+    "eventType": "JAM",
+    "eventSubType": "Jam",
+    "eventContent": "北外環 北外環車道至北外環路口 發生壅塞",
+    "eventTownName": null,
+    "eventSource": "TTIME",
+    "eventLocation": "",
+    "eventWgsx": "120.2504392308465",
+    "eventWgsy": "23.060532260344665",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-23T16:00:20+08:00",
+    "atisUpdateTime": "2026-12-23T16:14:48+08:00"
+}
