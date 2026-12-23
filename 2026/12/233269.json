@@ -1,0 +1,16 @@
+{
+    "eventId": "233269",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "6260251徐明福線路遷移工程",
+    "eventTownName": "仁德區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.2519492612907",
+    "eventWgsy": "22.967985738809606",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-23T10:28:39+08:00",
+    "atisUpdateTime": "2026-12-23T10:44:38+08:00"
+}
