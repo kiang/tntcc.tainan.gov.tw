@@ -1,0 +1,16 @@
+{
+    "eventId": "20261224115155001",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "工廠及倉庫(含石化工業設備設施)",
+    "eventTownName": "柳營區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.35399709189556",
+    "eventWgsy": "23.284713076135276",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-24T11:52:38+08:00",
+    "atisUpdateTime": "2026-12-24T11:59:36+08:00"
+}
