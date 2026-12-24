@@ -1,0 +1,16 @@
+{
+    "eventId": "G000520",
+    "eventType": "JAM",
+    "eventSubType": "Jam",
+    "eventContent": "永華路 平豐路至西門路(東向) 發生壅塞",
+    "eventTownName": "安平區",
+    "eventSource": "TTIME",
+    "eventLocation": "",
+    "eventWgsx": "120.16413195984833",
+    "eventWgsy": "22.991699575996478",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-24T17:46:18+08:00",
+    "atisUpdateTime": "2026-12-24T17:59:56+08:00"
+}
