@@ -1,0 +1,16 @@
+{
+    "eventId": "20261224155118003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "其他",
+    "eventTownName": "新化區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.30543888283327",
+    "eventWgsy": "23.024201016841747",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-24T15:53:06+08:00",
+    "atisUpdateTime": "2026-12-24T15:59:42+08:00"
+}
