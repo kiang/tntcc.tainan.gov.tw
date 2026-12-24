@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01302",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "山上區",
+    "eventSource": "PWB",
+    "eventLocation": "743001台灣臺南市山上區",
+    "eventWgsx": "120.36118407726414",
+    "eventWgsy": "23.083988671057643",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-24T15:34:46+08:00",
+    "atisUpdateTime": "2026-12-24T15:44:54+08:00"
+}
