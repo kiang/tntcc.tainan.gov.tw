@@ -1,0 +1,16 @@
+{
+    "eventId": "234351",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "7260620臺南市永康區公所線路遷移",
+    "eventTownName": "永康區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.23483191381727",
+    "eventWgsy": "22.99852728865497",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-24T14:37:39+08:00",
+    "atisUpdateTime": "2026-12-24T14:44:50+08:00"
+}
