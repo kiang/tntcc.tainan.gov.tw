@@ -1,0 +1,16 @@
+{
+    "eventId": "20261224125058017",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "六甲區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.31519651543515",
+    "eventWgsy": "23.244333020280273",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-24T12:51:18+08:00",
+    "atisUpdateTime": "2026-12-24T12:59:37+08:00"
+}
