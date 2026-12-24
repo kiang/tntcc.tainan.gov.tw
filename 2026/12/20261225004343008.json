@@ -1,0 +1,16 @@
+{
+    "eventId": "20261225004343008",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "誤(謊)報",
+    "eventTownName": "東區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.22995521044062",
+    "eventWgsy": "22.988770471172742",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-25T00:45:46+08:00",
+    "atisUpdateTime": "2026-12-25T00:59:42+08:00"
+}
