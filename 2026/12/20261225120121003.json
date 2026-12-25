@@ -1,0 +1,16 @@
+{
+    "eventId": "20261225120121003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "工廠及倉庫(含石化工業設備設施)",
+    "eventTownName": "新營區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.28092190713504",
+    "eventWgsy": "23.30168032020398",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-25T12:02:31+08:00",
+    "atisUpdateTime": "2026-12-25T12:14:32+08:00"
+}
