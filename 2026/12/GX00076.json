@@ -1,8 +1,8 @@
 {
     "eventId": "GX00076",
     "eventType": "JAM",
-    "eventSubType": "Jam",
-    "eventContent": "國民路 大同路至南門健康路口(北向) 發生壅塞",
+    "eventSubType": "HeavyJam",
+    "eventContent": "國民路 大同路至南門健康路口(北向) 發生重度壅塞",
     "eventTownName": "南區",
     "eventSource": "TTIME",
     "eventLocation": "",
@@ -11,6 +11,6 @@
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
-    "eventHappenTime": "2026-12-25T15:16:18+08:00",
-    "atisUpdateTime": "2026-12-25T15:59:51+08:00"
+    "eventHappenTime": "2026-12-25T16:01:18+08:00",
+    "atisUpdateTime": "2026-12-25T16:14:52+08:00"
 }
