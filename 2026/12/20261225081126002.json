@@ -1,0 +1,16 @@
+{
+    "eventId": "20261225081126002",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "龍崎區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.36781400639634",
+    "eventWgsy": "22.93631247291368",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-25T08:11:47+08:00",
+    "atisUpdateTime": "2026-12-25T08:14:27+08:00"
+}
