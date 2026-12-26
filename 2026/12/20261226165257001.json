@@ -1,0 +1,16 @@
+{
+    "eventId": "20261226165257001",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "玉井區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.46609284937831",
+    "eventWgsy": "23.123771097044088",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-26T16:54:34+08:00",
+    "atisUpdateTime": "2026-12-26T16:59:39+08:00"
+}
