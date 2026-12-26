@@ -1,0 +1,16 @@
+{
+    "eventId": "233659",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "臺南市麻豆區清水里南48區道及海埔里南49線雨水下水道新建工程",
+    "eventTownName": "麻豆區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.2194947840463",
+    "eventWgsy": "23.197151739634",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-26T09:05:38+08:00",
+    "atisUpdateTime": "2026-12-26T09:14:31+08:00"
+}
