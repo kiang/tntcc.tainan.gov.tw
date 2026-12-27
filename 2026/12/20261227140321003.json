@@ -2,7 +2,7 @@
     "eventId": "20261227140321003",
     "eventType": "DISASTER",
     "eventSubType": "火災",
-    "eventContent": "一般(集合)住宅",
+    "eventContent": "臨時屋(含工寮、樣品屋、雞舍等無門牌之建築物)",
     "eventTownName": "安平區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
@@ -12,5 +12,5 @@
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-27T14:05:24+08:00",
-    "atisUpdateTime": "2026-12-27T14:44:36+08:00"
+    "atisUpdateTime": "2026-12-27T14:59:36+08:00"
 }
