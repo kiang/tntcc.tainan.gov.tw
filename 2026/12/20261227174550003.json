@@ -2,15 +2,15 @@
     "eventId": "20261227174550003",
     "eventType": "DISASTER",
     "eventSubType": "火災",
-    "eventContent": "工廠及倉庫(含石化工業設備設施)",
+    "eventContent": "誤(謊)報",
     "eventTownName": "七股區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.14460136793767",
-    "eventWgsy": "23.122609756640966",
+    "eventWgsx": "120.14396593827827",
+    "eventWgsy": "23.125952747359385",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-27T17:46:56+08:00",
-    "atisUpdateTime": "2026-12-27T17:59:40+08:00"
+    "atisUpdateTime": "2026-12-27T18:14:40+08:00"
 }
