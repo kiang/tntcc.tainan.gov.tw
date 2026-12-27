@@ -3,7 +3,7 @@
     "eventType": "ACCIDENT",
     "eventSubType": "緊急救護",
     "eventContent": "車禍",
-    "eventTownName": null,
+    "eventTownName": "新市區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
     "eventWgsx": "120.30475729612216",
@@ -12,5 +12,5 @@
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-27T19:41:20+08:00",
-    "atisUpdateTime": "2026-12-27T20:29:43+08:00"
+    "atisUpdateTime": "2026-12-27T20:44:44+08:00"
 }
