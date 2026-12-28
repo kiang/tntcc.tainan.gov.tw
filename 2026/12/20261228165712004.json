@@ -6,11 +6,11 @@
     "eventTownName": "安南區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.19225789915907",
-    "eventWgsy": "23.020530270890966",
+    "eventWgsx": "120.19214769333519",
+    "eventWgsy": "23.020611363576187",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
-    "eventHappenTime": "2026-12-28T16:59:44+08:00",
-    "atisUpdateTime": "2026-12-28T16:59:44+08:00"
+    "eventHappenTime": "2026-12-28T16:59:17+08:00",
+    "atisUpdateTime": "2026-12-28T17:14:44+08:00"
 }
