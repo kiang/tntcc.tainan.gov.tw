@@ -1,0 +1,16 @@
+{
+    "eventId": "20261228185747019",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "永康區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.22915280390943",
+    "eventWgsy": "23.01296330231026",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T18:58:19+08:00",
+    "atisUpdateTime": "2026-12-28T18:59:47+08:00"
+}
