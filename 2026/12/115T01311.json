@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01311",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "701台灣臺南市東區崇德十九街19號",
+    "eventWgsx": "120.22833509249408",
+    "eventWgsy": "22.968149753204845",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T10:12:24+08:00",
+    "atisUpdateTime": "2026-12-28T10:29:34+08:00"
+}
