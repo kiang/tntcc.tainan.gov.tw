@@ -1,0 +1,16 @@
+{
+    "eventId": "235509",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "臺南孝智161kV及22.8kV共同路徑電纜管路拉結線工程(0k+000~5k+000)",
+    "eventTownName": "學甲區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.16454165505488",
+    "eventWgsy": "23.271202851013765",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T14:22:41+08:00",
+    "atisUpdateTime": "2026-12-28T14:44:46+08:00"
+}
