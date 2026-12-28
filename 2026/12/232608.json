@@ -1,0 +1,16 @@
+{
+    "eventId": "232608",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "西港區金砂及南海里等汰換管線工程",
+    "eventTownName": "西港區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.19606034000552",
+    "eventWgsy": "23.11953834409452",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T09:21:53+08:00",
+    "atisUpdateTime": "2026-12-28T09:44:32+08:00"
+}
