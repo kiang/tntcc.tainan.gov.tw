@@ -3,14 +3,14 @@
     "eventType": "ACCIDENT",
     "eventSubType": "緊急救護",
     "eventContent": "車禍",
-    "eventTownName": "安南區",
+    "eventTownName": "新市區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.24345798041202",
-    "eventWgsy": "23.062114255264806",
+    "eventWgsx": "120.25559984078174",
+    "eventWgsy": "23.070799923539496",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-28T07:47:18+08:00",
-    "atisUpdateTime": "2026-12-28T07:59:29+08:00"
+    "atisUpdateTime": "2026-12-28T08:14:30+08:00"
 }
