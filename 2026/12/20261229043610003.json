@@ -1,0 +1,16 @@
+{
+    "eventId": "20261229043610003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "工廠及倉庫(含石化工業設備設施)",
+    "eventTownName": "永康區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.2251578138078",
+    "eventWgsy": "23.035029561446855",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-29T04:37:00+08:00",
+    "atisUpdateTime": "2026-12-29T04:44:21+08:00"
+}
