@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01310",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "安平區",
+    "eventSource": "PWB",
+    "eventLocation": "708台灣臺南市安平區怡平里華平路418號旁建平八街口",
+    "eventWgsx": "120.17519449916196",
+    "eventWgsy": "22.991307537029066",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T09:11:29+08:00",
+    "atisUpdateTime": "2026-12-28T09:29:32+08:00"
+}
