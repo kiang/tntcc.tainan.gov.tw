@@ -1,0 +1,16 @@
+{
+    "eventId": "20261228104439003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "其他",
+    "eventTownName": "鹽水區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.26528618039178",
+    "eventWgsy": "23.311133361480262",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T10:46:12+08:00",
+    "atisUpdateTime": "2026-12-28T10:59:34+08:00"
+}
