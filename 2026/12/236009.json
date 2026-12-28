@@ -1,0 +1,16 @@
+{
+    "eventId": "236009",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "台灣積體電路製造之4案",
+    "eventTownName": "安定區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.25505721567944",
+    "eventWgsy": "23.12319812673606",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T09:49:33+08:00",
+    "atisUpdateTime": "2026-12-28T09:59:33+08:00"
+}
