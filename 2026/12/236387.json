@@ -1,0 +1,16 @@
+{
+    "eventId": "236387",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "佳里區南24線配合路平汰換管線工程",
+    "eventTownName": "佳里區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.19399976232384",
+    "eventWgsy": "23.188676805856833",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-28T09:04:50+08:00",
+    "atisUpdateTime": "2026-12-28T09:14:31+08:00"
+}
