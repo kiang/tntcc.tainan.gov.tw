@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01316",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "其他",
+    "eventTownName": "安平區",
+    "eventSource": "PWB",
+    "eventLocation": "708台灣臺南市安平區永華路二段6號",
+    "eventWgsx": "120.18486909799256",
+    "eventWgsy": "22.99255673611748",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-29T09:22:30+08:00",
+    "atisUpdateTime": "2026-12-29T09:44:28+08:00"
+}
