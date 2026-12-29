@@ -1,0 +1,16 @@
+{
+    "eventId": "237390",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "用戶銜接配管及新設配管(S2L558371-S2L558373)",
+    "eventTownName": "新營區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.32300364404954",
+    "eventWgsy": "23.315773237264576",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-29T13:21:31+08:00",
+    "atisUpdateTime": "2026-12-29T13:44:39+08:00"
+}

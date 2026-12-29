@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01318",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "南區",
+    "eventSource": "PWB",
+    "eventLocation": "702台灣臺南市南區中華西路一段40巷1號",
+    "eventWgsx": "120.18419609786204",
+    "eventWgsy": "22.968694752957937",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-29T13:24:31+08:00",
+    "atisUpdateTime": "2026-12-29T13:44:39+08:00"
+}
