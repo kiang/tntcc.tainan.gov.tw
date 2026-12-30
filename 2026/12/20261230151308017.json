@@ -3,14 +3,14 @@
     "eventType": "ACCIDENT",
     "eventSubType": "緊急救護",
     "eventContent": "車禍",
-    "eventTownName": "六甲區",
+    "eventTownName": "柳營區",
     "eventSource": "FD_INSTANTCASE",
     "eventLocation": "",
-    "eventWgsx": "120.37219993664223",
-    "eventWgsy": "23.23759992659623",
+    "eventWgsx": "120.37042201303613",
+    "eventWgsy": "23.239768599155447",
     "eventPolyline": null,
     "eventPolygon": null,
     "eventTop": false,
     "eventHappenTime": "2026-12-30T15:13:29+08:00",
-    "atisUpdateTime": "2026-12-30T15:14:39+08:00"
+    "atisUpdateTime": "2026-12-30T15:29:39+08:00"
 }
