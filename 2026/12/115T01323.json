@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01323",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "東區崇明十街70巷33號",
+    "eventWgsx": "120.22241209327824",
+    "eventWgsy": "22.975869747775626",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-30T13:08:22+08:00",
+    "atisUpdateTime": "2026-12-30T13:14:44+08:00"
+}

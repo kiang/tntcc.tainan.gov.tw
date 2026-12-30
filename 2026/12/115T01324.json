@@ -1,0 +1,16 @@
+{
+    "eventId": "115T01324",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "柳營區",
+    "eventSource": "PWB",
+    "eventLocation": "736台灣臺南市柳營區中山西路三段476號",
+    "eventWgsx": "120.30387408572476",
+    "eventWgsy": "23.27612153565559",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-30T13:09:05+08:00",
+    "atisUpdateTime": "2026-12-30T13:14:44+08:00"
+}
