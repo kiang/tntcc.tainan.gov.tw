@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03867",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "中西區",
+    "eventSource": "PWB",
+    "eventLocation": "700台灣臺南市中西區西湖街59巷27號",
+    "eventWgsx": "120.18490509808032",
+    "eventWgsy": "23.002897728820248",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-30T11:22:20+08:00",
+    "atisUpdateTime": "2026-12-30T16:59:36+08:00"
+}
