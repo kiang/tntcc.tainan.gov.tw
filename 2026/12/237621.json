@@ -1,0 +1,16 @@
+{
+    "eventId": "237621",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "埋設電信引上管",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.22992280431679",
+    "eventWgsy": "22.977427221423508",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-30T08:55:25+08:00",
+    "atisUpdateTime": "2026-12-30T09:14:32+08:00"
+}
