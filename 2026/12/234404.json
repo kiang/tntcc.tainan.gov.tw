@@ -1,0 +1,16 @@
+{
+    "eventId": "234404",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "7260339謝耀仁線路遷移工程",
+    "eventTownName": "歸仁區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.30035020261917",
+    "eventWgsy": "22.969757438326734",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-30T10:29:06+08:00",
+    "atisUpdateTime": "2026-12-30T10:44:36+08:00"
+}
