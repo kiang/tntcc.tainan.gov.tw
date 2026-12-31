@@ -1,0 +1,16 @@
+{
+    "eventId": "TVPark_07",
+    "eventType": "JAM",
+    "eventSubType": "Jam",
+    "eventContent": "南134 (堤塘港路至樹谷大道) 發生壅塞",
+    "eventTownName": null,
+    "eventSource": "TTIME",
+    "eventLocation": "",
+    "eventWgsx": "120.26492202434677",
+    "eventWgsy": "23.089728099583937",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T15:16:18+08:00",
+    "atisUpdateTime": "2026-12-31T15:29:52+08:00"
+}
