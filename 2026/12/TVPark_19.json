@@ -1,0 +1,16 @@
+{
+    "eventId": "TVPark_19",
+    "eventType": "JAM",
+    "eventSubType": "Jam",
+    "eventContent": "樹谷大道快車道 (看西路至南134) 發生壅塞",
+    "eventTownName": null,
+    "eventSource": "TTIME",
+    "eventLocation": "",
+    "eventWgsx": "120.26119445727409",
+    "eventWgsy": "23.091940737681025",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T08:56:18+08:00",
+    "atisUpdateTime": "2026-12-31T08:59:54+08:00"
+}
