@@ -1,0 +1,16 @@
+{
+    "eventId": "20261231130546002",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "一般(集合)住宅",
+    "eventTownName": "安平區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.16114308560213",
+    "eventWgsy": "22.9899153102662",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T13:06:57+08:00",
+    "atisUpdateTime": "2026-12-31T13:14:44+08:00"
+}
