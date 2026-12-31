@@ -1,0 +1,16 @@
+{
+    "eventId": "235744",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "修配管(S2D510291-S2L552190)",
+    "eventTownName": "鹽水區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.27188638397274",
+    "eventWgsy": "23.324266336042065",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T14:03:08+08:00",
+    "atisUpdateTime": "2026-12-31T14:14:49+08:00"
+}
