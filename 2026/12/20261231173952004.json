@@ -1,0 +1,16 @@
+{
+    "eventId": "20261231173952004",
+    "eventType": "ACCIDENT",
+    "eventSubType": "緊急救護",
+    "eventContent": "車禍",
+    "eventTownName": "安定區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.2558998291727",
+    "eventWgsy": "23.1249999627335",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T17:41:21+08:00",
+    "atisUpdateTime": "2026-12-31T17:44:52+08:00"
+}

@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03878",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "學甲區",
+    "eventSource": "PWB",
+    "eventLocation": "726台灣臺南市學甲區光華里中洲419號",
+    "eventWgsx": "120.16051310332031",
+    "eventWgsy": "23.247542556270872",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T09:33:39+08:00",
+    "atisUpdateTime": "2026-12-31T17:44:37+08:00"
+}
