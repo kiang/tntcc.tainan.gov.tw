@@ -1,0 +1,16 @@
+{
+    "eventId": "115MI03877",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "中西區",
+    "eventSource": "PWB",
+    "eventLocation": "700台灣台南市中西区西湖里湖美一街130巷1號",
+    "eventWgsx": "120.18122839854384",
+    "eventWgsy": "23.004520427686657",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T09:20:39+08:00",
+    "atisUpdateTime": "2026-12-31T17:59:38+08:00"
+}
