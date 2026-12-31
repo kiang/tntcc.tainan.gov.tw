@@ -1,0 +1,16 @@
+{
+    "eventId": "233508",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "仁川長照給水",
+    "eventTownName": "南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.18193621789739",
+    "eventWgsy": "22.9377368900785",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T13:27:27+08:00",
+    "atisUpdateTime": "2026-12-31T13:44:47+08:00"
+}
