@@ -1,0 +1,16 @@
+{
+    "eventId": "233251",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "南區中華西路一段與健康路二段北側--路口監控接管工程(編號104-1)",
+    "eventTownName": "南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.18598709775553",
+    "eventWgsy": "22.9824929430697",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2026-12-31T10:45:02+08:00",
+    "atisUpdateTime": "2026-12-31T10:59:41+08:00"
+}
