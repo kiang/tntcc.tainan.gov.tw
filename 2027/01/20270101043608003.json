@@ -1,0 +1,16 @@
+{
+    "eventId": "20270101043608003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "臨時屋(含工寮、樣品屋、雞舍等無門牌之建築物)",
+    "eventTownName": "學甲區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.168559558154",
+    "eventWgsy": "23.261267357476882",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T04:40:06+08:00",
+    "atisUpdateTime": "2027-01-01T04:44:22+08:00"
+}
