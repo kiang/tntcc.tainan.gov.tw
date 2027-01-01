@@ -1,0 +1,16 @@
+{
+    "eventId": "20270101154703018",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "工廠及倉庫(含石化工業設備設施)",
+    "eventTownName": "安南區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.20314707849492",
+    "eventWgsy": "23.049759468855257",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T15:47:58+08:00",
+    "atisUpdateTime": "2027-01-01T15:59:42+08:00"
+}
