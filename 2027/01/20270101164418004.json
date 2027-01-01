@@ -1,0 +1,16 @@
+{
+    "eventId": "20270101164418004",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "一般(集合)住宅",
+    "eventTownName": "六甲區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.347541232042",
+    "eventWgsy": "23.222466942064077",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T16:44:55+08:00",
+    "atisUpdateTime": "2027-01-01T16:59:43+08:00"
+}
