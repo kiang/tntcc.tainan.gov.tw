@@ -1,0 +1,16 @@
+{
+    "eventId": "116T00002",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "漏水",
+    "eventTownName": "東區",
+    "eventSource": "PWB",
+    "eventLocation": "701台灣臺南市東區榮譽街127巷停車場出入口",
+    "eventWgsx": "120.21896009370226",
+    "eventWgsy": "22.976430747390534",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T09:11:36+08:00",
+    "atisUpdateTime": "2027-01-01T09:29:30+08:00"
+}
