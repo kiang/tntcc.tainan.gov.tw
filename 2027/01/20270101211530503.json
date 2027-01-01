@@ -1,0 +1,16 @@
+{
+    "eventId": "20270101211530503",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "山林",
+    "eventTownName": "歸仁區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.28598507800774",
+    "eventWgsy": "22.957388711232657",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T21:17:41+08:00",
+    "atisUpdateTime": "2027-01-01T21:29:51+08:00"
+}
