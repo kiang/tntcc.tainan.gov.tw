@@ -1,0 +1,16 @@
+{
+    "eventId": "116T00004",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": null,
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "709台灣臺南市安南區鳳凰里安中路一段698巷鳳凰公園-路燈140008",
+    "eventWgsx": "120.19845849677488",
+    "eventWgsy": "23.04257320078109",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T12:03:47+08:00",
+    "atisUpdateTime": "2027-01-01T12:14:36+08:00"
+}

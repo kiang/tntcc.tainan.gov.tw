@@ -1,0 +1,16 @@
+{
+    "eventId": "235030",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "環館二路管道工程",
+    "eventTownName": "安南區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.24037921395283",
+    "eventWgsy": "23.06681838163897",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T11:52:25+08:00",
+    "atisUpdateTime": "2027-01-01T12:14:36+08:00"
+}
