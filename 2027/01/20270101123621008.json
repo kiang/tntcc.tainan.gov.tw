@@ -1,0 +1,16 @@
+{
+    "eventId": "20270101123621008",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "安南區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.12389756818213",
+    "eventWgsy": "23.059957155568615",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T12:37:03+08:00",
+    "atisUpdateTime": "2027-01-01T12:44:36+08:00"
+}
