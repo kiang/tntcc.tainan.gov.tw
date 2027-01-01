@@ -1,0 +1,16 @@
+{
+    "eventId": "20270102065720018",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "一般(集合)住宅",
+    "eventTownName": "南化區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.45350502642621",
+    "eventWgsy": "23.06032523654059",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-02T06:57:57+08:00",
+    "atisUpdateTime": "2027-01-02T06:59:25+08:00"
+}
