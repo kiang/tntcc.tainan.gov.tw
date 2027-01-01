@@ -1,0 +1,16 @@
+{
+    "eventId": "20270101181250003",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "西港區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.21490701047367",
+    "eventWgsy": "23.131904945264615",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T18:15:05+08:00",
+    "atisUpdateTime": "2027-01-01T18:29:46+08:00"
+}
