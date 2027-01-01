@@ -1,0 +1,16 @@
+{
+    "eventId": "20270101161813018",
+    "eventType": "DISASTER",
+    "eventSubType": "火災",
+    "eventContent": "雜草(含廢棄物、墓地)",
+    "eventTownName": "麻豆區",
+    "eventSource": "FD_INSTANTCASE",
+    "eventLocation": "",
+    "eventWgsx": "120.28446995360149",
+    "eventWgsy": "23.195919236302544",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T16:18:47+08:00",
+    "atisUpdateTime": "2027-01-01T16:29:42+08:00"
+}
