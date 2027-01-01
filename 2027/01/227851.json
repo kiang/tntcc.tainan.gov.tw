@@ -1,0 +1,16 @@
+{
+    "eventId": "227851",
+    "eventType": "CONSTRUCTION",
+    "eventSubType": "",
+    "eventContent": "A250752蔡孟霖電桿遷移",
+    "eventTownName": "安定區",
+    "eventSource": "PWB",
+    "eventLocation": "",
+    "eventWgsx": "120.2350991681543",
+    "eventWgsy": "23.10184555962908",
+    "eventPolyline": null,
+    "eventPolygon": null,
+    "eventTop": false,
+    "eventHappenTime": "2027-01-01T13:04:07+08:00",
+    "atisUpdateTime": "2027-01-01T13:14:39+08:00"
+}
